@@ -30,11 +30,11 @@
 * Serialization to string was more difficult to get to work. 
 * Used the [Vogel Object Serialization Tutorial](http://www.vogella.com/tutorials/JavaSerialization/article.html) and [stackoverflow page](http://stackoverflow.com/questions/8887197/reliably-convert-any-object-to-string-and-then-back-again) as a start.
 * It was necessary to change the underlying classes to use `Serializable`.
-* The initial implementation using the [procedure proposed on many web sites](http://stackoverflow.com/questions/8887197/reliably-convert-any-object-to-string-and-then-back-again) could encode but failed to decode *TODO must add comments to that page for others*
+* The initial implementation using the [procedure proposed on many web sites](http://stackoverflow.com/questions/8887197/reliably-convert-any-object-to-string-and-then-back-again) could encode but failed to decode **TODO must add comments to that page for others to avoid the trap?**
 * An [alternative method](http://stackoverflow.com/questions/134492/how-to-serialize-an-object-into-a-string) that uses [base64 encoding](http://en.wikipedia.org/wiki/Base64) worked. Java8 now has its own  
 [base64 encoding](http://blog.eyallupu.com/2013/11/base64-encoding-in-java-8.html) so this simplified things.
 * More class changes were necessary after run time exceptions, overall much more complex to use than XSTREAM. 
-* The final file is **TODO**
+* The file produced are text files and contain the information but are not of much interest to look at [contacts.txt](http://bbk-pij-2014-66.github.io/cw4/contacts.txt), other than to note that `A` is repeated many times so file should compress a bit (see below)
 * It is important to alter `serialVersionUID` after any class alterations to produce an reasonable exception message on reading a file written from the previous version.
 
 ## Comparison of approaches
