@@ -1,1 +1,4 @@
 # PiJ Coursework 4
+## Packages, the use of `development` and branching
+* In previous Courseworks I found myself getting lost in the project. If everything is in a single directory one has a mixture of interfaces, implementation and unit tests all with similar names and this can be rather confusing. Using different directories for separate things would be good idea for me.
+* Related to this is the question of whether JUnit tests should be done in a separate package. Keith in cw2 feedback suggests *use a separate package(s) for the test(s)*. There different views on this [StackOverFlow: Where should I put my JUnit tests?](http://stackoverflow.com/questions/811827/where-should-i-put-my-junit-tests)
