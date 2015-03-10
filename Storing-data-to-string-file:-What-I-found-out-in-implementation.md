@@ -10,7 +10,20 @@
 
 * Although it is described as *a simple library to serialize objects to XML and back again* it does not require the underlying classes to be `Serializable`. So it is able to make a sensible, structured human readable XML file *without any modifications of the underlying classes*. 
 * XSTREAM uses reflection and its use of constructors is a bit of a mystery to me. Because I have singleton objects to issue id's it was necessary to register id's after the read in to make sure that they are not reissued.
-* The structure of XML document produced is interesting: [contacts.xml](http://bbk-pij-2014-66.github.io/cw4/contacts.xml) **(Should display in most browsers)**
+* The structure of XML document produced is interesting: [contacts.xml](http://bbk-pij-2014-66.github.io/cw4/contacts.xml) *(Should display in most browsers)* The way that objects are cross-referenced using `reference=` and an array field is really clever. For instance this defines a past meeting with 4 participants:
+
+```
+<cw4.PastMeetingImpl>
+<id>25</id>
+<date><time>-5181580800000</time><timezone>Europe/London</timezone></date>
+<contacts>
+<cw4.ContactImpl reference="../../../../contacts/cw4.ContactImpl"/>
+<cw4.ContactImpl reference="../../../../contacts/cw4.ContactImpl[2]"/>
+<cw4.ContactImpl reference="../../../../contacts/cw4.ContactImpl[3]"/>
+</contacts>
+<notes>Battle of Trafalgar</notes>
+</cw4.PastMeetingImpl>
+```
 
 ## Serialization to string and then file
 * Thought Serialization direct to a file might not meet the specification of a "text" file.
