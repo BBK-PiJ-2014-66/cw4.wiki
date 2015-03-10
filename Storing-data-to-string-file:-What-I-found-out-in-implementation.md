@@ -43,7 +43,7 @@
 * *feedback on errors* Here XStream produces really good feedback
 * *robustness* XStream generally copes with minor alterations in the Objects well. Serialization does not.
 * *human readability* no comparison here.
-* These results support the information XStream web page [Features section](http://xstream.codehaus.org/).
+* These results support the information from XStream web page [Features section](http://xstream.codehaus.org/).
 
 ## Conclusion
 
