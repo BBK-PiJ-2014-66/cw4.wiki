@@ -39,15 +39,14 @@
 
 ## Comparison of approaches
 * *size* [contacts.xml](http://bbk-pij-2014-66.github.io/cw4/contacts.xml) and [contacts.txt](http://bbk-pij-2014-66.github.io/cw4/contacts.txt) have same information but the XML is 2.1 KB compared to  7.4 KB for Serialization. Compression with gzip the reduces size to 0.5 KB and 3.5 KB. So XML produces smaller files.
-* *speed* Here Serialization is faster. JUnit tests FileSaveRetrieveTest are parameterized to run the same tests first for XML and then for serialization eclipse report 0.86 seconds and 0.11 seconds.
+* *speed* Here Serialization is faster. JUnit  FileSaveRetrieveTest is parameterized to run the same tests first for XML and then for serialization eclipse report 0.86 seconds and 0.11 seconds.
 * *feedback on errors* Here XStream produces really good feedback
 * *robustness* XStream generally copes with minor alterations in the Objects well. Serialization does not.
 * *human readability* no comparison here.
-* Results support the information [XStream](http://xstream.codehaus.org/)
+* These results support the information XStream web page [Features section](http://xstream.codehaus.org/).
 
 ## Conclusion
 
-XML storage seems a much better
-solution for any real word application (could parse old versions if classes where changed there is some chance of debugging user problems).
+Both Serialisation and XStream are easy to use and would reduce both development time and maintenance for a real world contact manager. XStream would be much best solution as it would mean there was some chance of debugging user problems and it would be possible to parse old versions of the files much more easily.
 
 
