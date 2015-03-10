@@ -10,7 +10,7 @@
 
 * Although it is described as *a simple library to serialize objects to XML and back again* it does not require the underlying classes to be `Serializable`. So it is able to make a sensible, structured human readable XML file *without any modifications of the underlying classes*. 
 * XSTREAM uses reflection and its use of constructors is a bit of a mystery to me. Because I have singleton objects to issue id's it was necessary to register id's after the read in to make sure that they are not reissued.
-* The structure of XML document produced is interesting. *TODO write a bit about this*
+* The structure of XML document produced is interesting: [contacts.xml](http://bbk-pij-2014-66.github.io/cw4/contacts.xml) **(Should display in most browsers)**
 
 ## Serialization to string and then file
 * Thought Serialization direct to a file might not meet the specification of a "text" file.
