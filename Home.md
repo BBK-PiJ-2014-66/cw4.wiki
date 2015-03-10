@@ -1,4 +1,5 @@
-# PiJ Coursework 4
+# Contact Manager
+* PiJ Coursework 4 the sheet [[docs/cw4.pdf]] detailing the task.
 
 ## topics
 * [[Packages, the use of `development` and branching|Packages, the use of `development` and branching]]
