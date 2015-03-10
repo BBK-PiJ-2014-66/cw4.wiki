@@ -4,7 +4,7 @@
 
 ## XSTREAM to write XML
 * Using [XSTREAM](http://xstream.codehaus.org/) is really easy: 
-  * download 
+  * download [Stable version 1.4.8 Binary distribution](https://nexus.codehaus.org/content/repositories/releases/com/thoughtworks/xstream/xstream-distribution/1.4.8/xstream-distribution-1.4.8-bin.zip)
   * add `xstream-1.4.8.jar` and `xmlpull-1.1.3.1.jar` to the Java Build Path in eclipse.
   * follow the [two minute tutorial](http://xstream.codehaus.org/tutorial.html) and the job is pretty much done.
 
