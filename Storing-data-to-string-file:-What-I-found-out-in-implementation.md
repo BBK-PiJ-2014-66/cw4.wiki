@@ -2,14 +2,14 @@
 * See [[Storing data: Initial ideas|Storing data: initial ideas]] page for reasons for choice of approach.
 * It seemed sensible to split the job into two parts. First worked out how to encode the object to a String and to decode from it. Then once this was coded/tested it was simple to use this to write to/read from a file.
 
-## XSTREAM to write XML
-* Using [XSTREAM](http://xstream.codehaus.org/) is really easy: 
+## XStream to write XML
+* Using [XStream](http://xstream.codehaus.org/) is really easy: 
   * download [Stable version 1.4.8 Binary distribution](https://nexus.codehaus.org/content/repositories/releases/com/thoughtworks/xstream/xstream-distribution/1.4.8/xstream-distribution-1.4.8-bin.zip)
   * add `xstream-1.4.8.jar` and `xmlpull-1.1.3.1.jar` to the Java Build Path in eclipse.
   * follow the [two minute tutorial](http://xstream.codehaus.org/tutorial.html) and the job is pretty much done.
 
 * Although it is described as *a simple library to serialize objects to XML and back again* it does not require the underlying classes to be `Serializable`. So it is able to make a sensible, structured human readable XML file *without any modifications of the underlying classes*. 
-* XSTREAM uses reflection and its use of constructors is a bit of a mystery to me. Because I have singleton objects to issue id's it was necessary to register id's after the read in to make sure that they are not reissued.
+* XStream uses reflection and its use of constructors is a bit of a mystery to me. Because I have singleton objects to issue id's it was necessary to register id's after the read in to make sure that they are not reissued.
 * The structure of XML document produced is interesting: [contacts.xml](http://bbk-pij-2014-66.github.io/cw4/contacts.xml) *(Should display in most browsers)* The way that objects are cross-referenced using `reference=` and an array field is really clever. For instance this defines a past meeting with 4 participants:
 
 ```
@@ -38,8 +38,14 @@
 * It is important to alter `serialVersionUID` after any class alterations to produce an reasonable exception message on reading a file written from the previous version.
 
 ## Comparison of approaches
-* *size* [contacts.xml](http://bbk-pij-2014-66.github.io/cw4/contacts.xml) and [contacts.txt](http://bbk-pij-2014-66.github.io/cw4/contacts.txt) have same information but the XML is 2.1 KB compared to  7.4 KB for SERIALIZATION. Compression with gzip the reduces size to 0.5 KB and 3.5 KB. So XML produces smaller files.
-* *speed* 
+* *size* [contacts.xml](http://bbk-pij-2014-66.github.io/cw4/contacts.xml) and [contacts.txt](http://bbk-pij-2014-66.github.io/cw4/contacts.txt) have same information but the XML is 2.1 KB compared to  7.4 KB for Serialization. Compression with gzip the reduces size to 0.5 KB and 3.5 KB. So XML produces smaller files.
+* *speed* Here Serialization is faster. JUnit tests FileSaveRetrieveTest are parameterized to run the same tests first for XML and then for serialization eclipse report 0.86 seconds and 0.11 seconds.
+* *feedback on errors* Here XStream produces really good feedback
+* *robustness* XStream generally copes with minor alterations in the Objects well. Serialization does not.
+* *human readability* no comparison here.
+* Results support the information [XStream](http://xstream.codehaus.org/)
+
+## Conclusion
 
 XML storage seems a much better
 solution for any real word application (could parse old versions if classes where changed there is some chance of debugging user problems).
