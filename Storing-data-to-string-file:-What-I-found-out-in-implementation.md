@@ -34,10 +34,13 @@
 * An [alternative method](http://stackoverflow.com/questions/134492/how-to-serialize-an-object-into-a-string) that uses [base64 encoding](http://en.wikipedia.org/wiki/Base64) worked. Java8 now has its own  
 [base64 encoding](http://blog.eyallupu.com/2013/11/base64-encoding-in-java-8.html) so this simplified things.
 * More class changes were necessary after run time exceptions, overall much more complex to use than XSTREAM. 
-* The file produced are text files and contain the information but are not of much interest to look at [contacts.txt](http://bbk-pij-2014-66.github.io/cw4/contacts.txt), other than to note that `A` is repeated many times so file should compress a bit (see below)
+* The file produced are text files and contain the information but are not of much interest to look at [contacts.txt](http://bbk-pij-2014-66.github.io/cw4/contacts.txt), other than to note that `A` is repeated many times (presumably because of repeated `0` in original) so file should compress a bit (see below)
 * It is important to alter `serialVersionUID` after any class alterations to produce an reasonable exception message on reading a file written from the previous version.
 
 ## Comparison of approaches
+* *size* [contacts.xml](http://bbk-pij-2014-66.github.io/cw4/contacts.xml) and [contacts.txt](http://bbk-pij-2014-66.github.io/cw4/contacts.txt) have same information but the XML is 2.1 KB compared to  7.4 KB for SERIALIZATION. Compression with gzip the reduces size to 0.5 KB and 3.5 KB. So XML produces smaller files.
+* *speed* 
+
 XML storage seems a much better
 solution for any real word application (could parse old versions if classes where changed there is some chance of debugging user problems).
 
