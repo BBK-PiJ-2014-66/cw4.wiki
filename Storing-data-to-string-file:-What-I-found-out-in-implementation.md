@@ -9,8 +9,9 @@
 * The structure of XML document produced is interesting. *TODO write a bit about this*
 
 ## Serialization to string and then file
-* Thought Serialization direct to a file did not meet the specification of a "text" file.
+* Thought Serialization direct to a file might not meet the specification of a "text" file.
 * Serialization to string was more difficult to get to work. 
+* Used the [Vogel Object Serialization Tutorial](http://www.vogella.com/tutorials/JavaSerialization/article.html) and [stackoverflow page](http://stackoverflow.com/questions/8887197/reliably-convert-any-object-to-string-and-then-back-again) as a start.
 * It was necessary to change the underlying classes to use `Serializable`.
 * The initial implementation using the [procedure proposed on many web sites](http://stackoverflow.com/questions/8887197/reliably-convert-any-object-to-string-and-then-back-again) could encode but failed to decode *TODO must add comments to that page for others*
 * An [alternative method](http://stackoverflow.com/questions/134492/how-to-serialize-an-object-into-a-string) that uses [base64 encoding](http://en.wikipedia.org/wiki/Base64) worked. Java8 now has its own  
