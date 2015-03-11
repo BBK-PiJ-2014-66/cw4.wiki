@@ -7,7 +7,7 @@ _11 March 2015_
 
 * So try refactoring _initial plan_
  * Create a new package `serialencoder` to contain the encoder/decoder stuff - this can be in `src` rather than `development` to be same in Master and Development branches.
- * Create a separate Interface `SerialEncoder` that provides methods to encode an Object to a String and back again. This will have two implementations: `SerialEncoderXStreamXML`  and `SerialEncoderJOSBase64` (Java Object Stream Base64 encoded)
+ * Create a separate Interface `SerialEncoder` that provides methods to encode an Object to a String and back again. This will have two implementations: `SerialEncoderImplXStreamXML`  and `SerialEncoderImplJOSBase64` (Java Object Stream Base64 encoded)
  * Rename `FileSaveRetrieveMethod` as `SerialEncoderType` with two values `XSTREAMXML` and `JOSBASE64`
  * `FileSaveRetrieveImpl` will only provide methods to save and retrieve from files. The string methods will go.
  * `FileSaveRetrieveMethod` will have a  `SerialEncoder` class variable that will be initialized to `JOSBASE64` and can be overridden by setMethod() to a new object. This will be used to do the encoding. 
