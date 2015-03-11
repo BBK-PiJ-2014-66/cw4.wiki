@@ -6,6 +6,7 @@ _11 March 2015_
   * The enum [FileSaveRetrieveMethod](https://github.com/BBK-PiJ-2014-66/cw4/blob/1.0.0/src/FileSaveRetrieveMethod.java) is badly named it is an `SerialEncoderType`
 
 * So try refactoring _initial plan_
+ * Create a new package `serialencoder` to contain the encoder/decoder stuff - this can be in `src` rather than `development` to be same in Master and Development branches.
  * Create a separate Interface `SerialEncoder` that provides methods to encode an Object to a String and back again. This will have two implementations: `SerialEncoderXStreamXML`  and `SerialEncoderJOSBase64` (Java Object Stream Base64 encoded)
  * Rename `FileSaveRetrieveMethod` as `SerialEncoderType` with two values `XSTREAMXML` and `JOSBASE64`
  * `FileSaveRetrieveImpl` will only provide methods to save and retrieve from files. The string methods will go.
