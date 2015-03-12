@@ -8,9 +8,12 @@ _11 March 2015_
 ### plan for refactoring
 * Create a new package `serialencoder` to contain the encoder/decoder stuff - this can be in `src` rather than `development` to be same in Master and Development branches.
 * Create a separate ~~Interface `SerialEncoder` that provides methods to encode an Object to a String or file and back again. This will have two implementations: `SerialEncoderImplXStreamXML`  and `SerialEncoderImplJOSBase64` (Java Object Stream Base64 encoded)~~
-* On second thoughts `SerialEncoder` should be an abstract class rather than an interface
+* On second thoughts ~~`SerialEncoder` should be an abstract class rather than an interface~~
  * It can provide methods to write the encoded string to file and to read (in common).
- * It will be extended to concrete classes `SerialEncoderXStreamXML` and `SerialEncoderJOSBase64` with the code for the particular encoding.
+ * ~~It will be extended to concrete classes `SerialEncoderXStreamXML` and `SerialEncoderJOSBase64` with the code for the particular encoding.~~
+* On 3rd thoughts `SerialEncoder` should be an interface that is implemented by abstract class `SerialEncoderImpl` (with the file I/O methods) that is extended by `SerialEncoderImplXSTREAMXML` and by `SerialEncoderImplJOSBASE64`. It is cleaner to have an interface for users.
+
+
 * Rename `FileSaveRetrieveMethod` as `SerialEncoderType` with two values `XSTREAMXML` and `JOSBASE64`
 * `FileSaveRetrieve` will only have methods to save and retrieve from files. The string methods will go.
 * `FileSaveRetrieveImpl` will:
