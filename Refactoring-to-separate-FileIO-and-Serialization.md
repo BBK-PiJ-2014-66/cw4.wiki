@@ -11,11 +11,12 @@ _11 March 2015_
 * On second thoughts `SerialEncoder` should be an abstract class rather than an interface
  * It can provide methods to write the encoded string to file and to read (in common).
  * It will be extended to concrete classes `SerialEncoderXStreamXML` and `SerialEncoderJOSBase64` with the code for the particular encoding.
- * This way I can avoid the static methods and if else selections in current [FileSaveRetrieveImpl](https://github.com/BBK-PiJ-2014-66/cw4/blob/1.0.0/src/FileSaveRetrieveImpl.java) 
 * Rename `FileSaveRetrieveMethod` as `SerialEncoderType` with two values `XSTREAMXML` and `JOSBASE64`
 * `FileSaveRetrieve` will only have methods to save and retrieve from files. The string methods will go.
 * `FileSaveRetrieveImpl` will:
   * have a  `SerialEncoder` class variable that will be initialized to a new `SerialEncoderImplJOSBase64` and can be overridden by setSerialEncoderType() to a new object. This will be used to do the encoding. 
   * use `SerialEncoder` to do its work. Just dealing with storing the name for the file and encoding type / object.
-* I think this is much cleaner more Object Oriented.
+
+* This way I can avoid the static methods and if else selections in current [FileSaveRetrieveImpl](https://github.com/BBK-PiJ-2014-66/cw4/blob/1.0.0/src/FileSaveRetrieveImpl.java) 
+* I think this is much cleaner and more Object Oriented - different functionality is in different classes, shared functionality is in the abstract class rather than having everything lumped into one class.
 * One advantage of having a development branch is that if the work does not go to plan _release 1.0.0_ can be marked as is.
