@@ -5,12 +5,13 @@ _11 March 2015_
   * [FileSaveRetrieveImpl](https://github.com/BBK-PiJ-2014-66/cw4/blob/1.0.0/src/FileSaveRetrieveImpl.java) mixes together file input/output with the two types of serialization support. 
   * The enum [FileSaveRetrieveMethod](https://github.com/BBK-PiJ-2014-66/cw4/blob/1.0.0/src/FileSaveRetrieveMethod.java) is badly named it is an `SerialEncoderType`
 
-* So try refactoring _initial plan_
- * Create a new package `serialencoder` to contain the encoder/decoder stuff - this can be in `src` rather than `development` to be same in Master and Development branches.
- * Create a separate Interface `SerialEncoder` that provides methods to encode an Object to a String and back again. This will have two implementations: `SerialEncoderImplXStreamXML`  and `SerialEncoderImplJOSBase64` (Java Object Stream Base64 encoded)
- * Rename `FileSaveRetrieveMethod` as `SerialEncoderType` with two values `XSTREAMXML` and `JOSBASE64`
- * `FileSaveRetrieveImpl` will only provide methods to save and retrieve from files. The string methods will go.
- * `FileSaveRetrieveMethod` will have a  `SerialEncoder` class variable that will be initialized to `JOSBASE64` and can be overridden by setMethod() to a new object. This will be used to do the encoding. 
- * I think this is more Object Oriented.
-
- * One advantage of having a development branch is that if the work does not go to plan _release 1.0.0_ can be marked.
+### plan for refactoring
+* Create a new package `serialencoder` to contain the encoder/decoder stuff - this can be in `src` rather than `development` to be same in Master and Development branches.
+* Create a separate Interface `SerialEncoder` that provides methods to encode an Object to a String or file and back again. This will have two implementations: `SerialEncoderImplXStreamXML`  and `SerialEncoderImplJOSBase64` (Java Object Stream Base64 encoded)
+* Rename `FileSaveRetrieveMethod` as `SerialEncoderType` with two values `XSTREAMXML` and `JOSBASE64`
+* `FileSaveRetrieve` will only have methods to save and retrieve from files. The string methods will go.
+* `FileSaveRetrieveImpl` will:
+  * have a  `SerialEncoder` class variable that will be initialized to a new `SerialEncoderImplJOSBase64` and can be overridden by setSerialEncoderType() to a new object. This will be used to do the encoding. 
+  * use `SerialEncoder` to do its work. Just dealing with storing the name for the file and encoding type / object.
+* I think this is much cleaner more Object Oriented.
+* One advantage of having a development branch is that if the work does not go to plan _release 1.0.0_ can be marked as is.
