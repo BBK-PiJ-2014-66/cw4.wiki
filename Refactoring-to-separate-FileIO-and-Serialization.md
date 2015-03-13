@@ -5,7 +5,7 @@ _11 March 2015_
   * [FileSaveRetrieveImpl](https://github.com/BBK-PiJ-2014-66/cw4/blob/1.0.0/src/FileSaveRetrieveImpl.java) mixes together file input/output with the two types of serialization support. 
   * The enum [FileSaveRetrieveMethod](https://github.com/BBK-PiJ-2014-66/cw4/blob/1.0.0/src/FileSaveRetrieveMethod.java) is badly named it is an `SerialEncoderType`
 
-### plan for refactoring
+### ~~plan for~~ refactoring
 * Create a new package `serialencoder` to contain the encoder/decoder stuff - this can be in `src` rather than `development` to be same in Master and Development branches.
 * Create a separate ~~Interface `SerialEncoder` that provides methods to encode an Object to a String or file and back again. This will have two implementations: `SerialEncoderImplXStreamXML`  and `SerialEncoderImplJOSBase64` (Java Object Stream Base64 encoded)~~
 * On second thoughts ~~`SerialEncoder` should be an abstract class rather than an interface~~
