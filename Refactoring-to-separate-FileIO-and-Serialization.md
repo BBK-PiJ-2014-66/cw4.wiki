@@ -12,9 +12,8 @@ _11 March 2015_
  * It can provide methods to write the encoded string to file and to read (in common).
  * ~~It will be extended to concrete classes `SerialEncoderXStreamXML` and `SerialEncoderJOSBase64` with the code for the particular encoding.~~
 * On 3rd thoughts `SerialEncoder` should be an interface that is implemented by abstract class `SerialEncoderImpl` (with the file I/O methods) that is extended by `SerialEncoderImplXSTREAMXML` and by `SerialEncoderImplJOSBASE64`. It is cleaner to have an interface for users.
+* ~~Move Enum `FileSaveRetrieveMethod` to  package `serialencoder` and call it`SerialEncoderType` with two values `XSTREAMXML` and `JOSBASE64`~~ Turns out that that the Enum is not needed at, delete it!
 
-
-* Rename `FileSaveRetrieveMethod` as `SerialEncoderType` with two values `XSTREAMXML` and `JOSBASE64`
 * `FileSaveRetrieve` will only have methods to save and retrieve from files. The string methods will go.
 * `FileSaveRetrieveImpl` will:
   * ~~have a  `SerialEncoder` class variable that will be initialized to a new `SerialEncoderImplJOSBase64` and can be overridden by setSerialEncoderType() to a new object. This will be used to do the encoding.~~
