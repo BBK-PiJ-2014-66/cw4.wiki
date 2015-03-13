@@ -18,8 +18,7 @@ _11 March 2015_
 * `FileSaveRetrieve` will only have methods to save and retrieve from files. The string methods will go.
 * `FileSaveRetrieveImpl` will:
   * ~~have a  `SerialEncoder` class variable that will be initialized to a new `SerialEncoderImplJOSBase64` and can be overridden by setSerialEncoderType() to a new object. This will be used to do the encoding.~~
-  * Just dealing with storing the name for the file and encoding type / object. The saving to file and retrieving will be done by a method provided by ???
-
+  * Just dealing with storing the name for the file and encoding type / object. It will use a single `SerialEncoder` to do the saving. For `development` branch this will be the `SerialEncoderImplXSTREAMXML` producing nice XML. But for the to-be-marked Master encoding will be done by `SerialEncoderImplJOSBASE64`. _Thinking about providing means to switch modes was unnecessary and complicated things!_
 * This way I can avoid the static methods and if else selections in current [FileSaveRetrieveImpl](https://github.com/BBK-PiJ-2014-66/cw4/blob/1.0.0/src/FileSaveRetrieveImpl.java) 
 * I think this is much cleaner and more Object Oriented - different functionality is in different classes, shared functionality is in the abstract class rather than having everything lumped into one class.
 * One advantage of having a development branch is that if the work does not go to plan _release 1.0.0_ can be marked as is.
