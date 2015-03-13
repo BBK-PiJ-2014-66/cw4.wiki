@@ -17,8 +17,8 @@ _11 March 2015_
 * Rename `FileSaveRetrieveMethod` as `SerialEncoderType` with two values `XSTREAMXML` and `JOSBASE64`
 * `FileSaveRetrieve` will only have methods to save and retrieve from files. The string methods will go.
 * `FileSaveRetrieveImpl` will:
-  * have a  `SerialEncoder` class variable that will be initialized to a new `SerialEncoderImplJOSBase64` and can be overridden by setSerialEncoderType() to a new object. This will be used to do the encoding. 
-  * use `SerialEncoder` to do its work. Just dealing with storing the name for the file and encoding type / object.
+  * ~~have a  `SerialEncoder` class variable that will be initialized to a new `SerialEncoderImplJOSBase64` and can be overridden by setSerialEncoderType() to a new object. This will be used to do the encoding.~~
+  * Just dealing with storing the name for the file and encoding type / object. The saving to file and retrieving will be done by a method provided by ???
 
 * This way I can avoid the static methods and if else selections in current [FileSaveRetrieveImpl](https://github.com/BBK-PiJ-2014-66/cw4/blob/1.0.0/src/FileSaveRetrieveImpl.java) 
 * I think this is much cleaner and more Object Oriented - different functionality is in different classes, shared functionality is in the abstract class rather than having everything lumped into one class.
