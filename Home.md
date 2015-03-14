@@ -5,6 +5,6 @@
 * [[Packages, the use of `development` and branching|Packages, the use of `development` and branching]]
 * Storing data to file
    * [[Initial ideas|Storing data: initial ideas]]
-   * [[Implementation|Storing data to string/file: What I found out in implementation]]
+   * [[Implementation and results|Storing data to string/file: What I found out in implementation]]
 * [[Refactoring to separate FileIO and Serialization| Refactoring to separate FileIO and Serialization]]
 * [JavaDoc for the project](http://bbk-pij-2014-66.github.io/cw4/javadoc/) *(development version)*
