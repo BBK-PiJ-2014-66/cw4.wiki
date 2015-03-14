@@ -25,3 +25,5 @@ Useful [StackOverFlow contribution](http://stackoverflow.com/questions/9256669/j
 After pondering the above decided to try two approaches:
 * Use Serialization with some kind of encoding to text
 * Use [XSTREAM](http://xstream.codehaus.org/) and write XML
+
+_Final thoughts_ Followed the above approaches and implemented both. In the end the `development` branch version uses XSTREAM whereas the `to-be-marked-lite` version uses Java Serialization with base64 encoding.
