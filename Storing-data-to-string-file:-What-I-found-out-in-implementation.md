@@ -13,16 +13,16 @@
 * The structure of XML document produced is interesting: [contacts.xml](http://bbk-pij-2014-66.github.io/cw4/contacts.xml) *(Should display in most browsers)* The way that objects are cross-referenced using `reference=` and an array field is really clever. For instance this defines a past meeting with 4 participants:
 
 ```
-<cw4.PastMeetingImpl>
+<contactmanager.PastMeetingImpl>
 <id>25</id>
 <date><time>-5181580800000</time><timezone>Europe/London</timezone></date>
 <contacts>
-<cw4.ContactImpl reference="../../../../contacts/cw4.ContactImpl"/>
-<cw4.ContactImpl reference="../../../../contacts/cw4.ContactImpl[2]"/>
-<cw4.ContactImpl reference="../../../../contacts/cw4.ContactImpl[3]"/>
+<contactmanager.ContactImpl reference="../../../../contacts/contactmanager.ContactImpl"/>
+<contactmanager.ContactImpl reference="../../../../contacts/contactmanager.ContactImpl[2]"/>
+<contactmanager.ContactImpl reference="../../../../contacts/contactmanager.ContactImpl[3]"/>
 </contacts>
 <notes>Battle of Trafalgar</notes>
-</cw4.PastMeetingImpl>
+</contactmanager.PastMeetingImpl>
 ```
 
 ## Serialization to string and then file
