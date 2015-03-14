@@ -22,3 +22,7 @@ _11 March 2015_
 * This way I can avoid the static methods and if else selections in current [FileSaveRetrieveImpl](https://github.com/BBK-PiJ-2014-66/cw4/blob/1.0.0/src/FileSaveRetrieveImpl.java) 
 * I think this is much cleaner and more Object Oriented - different functionality is in different classes, shared functionality is in the abstract class rather than having everything lumped into one class.
 * One advantage of having a development branch is that if the work does not go to plan _release 1.0.0_ can be marked as is.
+
+-----
+
+_Final thoughts. It all worked out in the end. The above was rather a lot of work but it was useful._
