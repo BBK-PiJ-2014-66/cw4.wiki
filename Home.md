@@ -7,4 +7,4 @@
    * [[Initial ideas|Storing data: initial ideas]]
    * [[Implementation|Storing data to string/file: What I found out in implementation]]
 * [[Refactoring to separate FileIO and Serialization| Refactoring to separate FileIO and Serialization]]
-* [cw4 package JavaDoc](http://bbk-pij-2014-66.github.io/cw4/javadoc/) *(development version)*
+* [JavaDoc for the project](http://bbk-pij-2014-66.github.io/cw4/javadoc/) *(development version)*
