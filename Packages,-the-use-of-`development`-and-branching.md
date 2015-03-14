@@ -4,3 +4,4 @@
 * As the interfaces are in the default package then I think it is impossible to write normal JUnit tests in a different package because there is no way in modern Java to import from default package. (Have spent a long time on the Moodle debating this and it is pointless as the default package simply should not be used for anything other than a "toy".)
 * To get around this decided to do the development work in a directory `development` using packages.
 * Once development is complete will use git to create a `development` branch. Then will switch back to master and tidy things up for the *official-to-be-marked-submission* collapsing everything into the default package and removing the directory `development`
+* _Final thoughts_ Followed the above strategy but got rid of the separate `development` directory instead working in `src` only. Ended up renaming packages so the git history is rather confused!
