@@ -10,9 +10,9 @@ _Sunday 15 March 2015_
   run to run. So this `pretendNow` variable is currently included in the state. Not a good idea
   there is no need for it to be stored. *So need to get rid of `pretendNow` as a class variable.
 * `ContactManagerImpl` has methods:
- * public `setPretendNow` from interface `ContactManagerPlus`
- * public `getPretendNow` from interface `ContactManagerPlus`
- * private `checkDateIsFuture(date)`
+ * public [setPretendNow](https://github.com/BBK-PiJ-2014-66/cw4/blob/2.0.0/src/ContactManagerImpl.java#L456) from interface `ContactManagerPlus`
+ * public [getPretendNow](https://github.com/BBK-PiJ-2014-66/cw4/blob/2.0.0/src/ContactManagerImpl.java#L464) from interface `ContactManagerPlus`
+ * private [checkDateIsFuture(date)](https://github.com/BBK-PiJ-2014-66/cw4/blob/2.0.0/src/ContactManagerImpl.java#L481)
 * In addition have Uninstantiable class [CalendarUtils](somelink) with a single static method:
  * [public static boolean sameDate(Calendar,Calendar)](somelink)
 
