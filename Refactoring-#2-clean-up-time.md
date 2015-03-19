@@ -5,7 +5,7 @@ _Sunday 15 March 2015_
   * [Calendar getPretendNow()](https://github.com/BBK-PiJ-2014-66/cw4/blob/2.0.0/src/ContactManagerPlus.java#L33)
 * _Thursday 19 March: carry on ..._
 * These two methods are about JUnit testing and should not be exposed in the Interface for normal use.
-* The implementation `ContactManagerImpl` has a  class variable [Calendar pretendNow](somelink).
+* The implementation `ContactManagerImpl` has a  class variable [Calendar pretendNow](https://github.com/BBK-PiJ-2014-66/cw4/blob/2.0.0/src/ContactManagerImpl.java#L46).
   This is particularly problematic as Serialization is used to store the state for
   run to run. So this `pretendNow` variable is currently included in the state. Not a good idea
   there is no need for it to be stored. *So need to get rid of `pretendNow` as a class variable.
