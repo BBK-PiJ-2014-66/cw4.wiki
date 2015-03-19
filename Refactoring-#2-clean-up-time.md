@@ -1,7 +1,23 @@
 _Sunday 15 March 2015_
 * Looking at [to be marked version 2.0.0](https://github.com/BBK-PiJ-2014-66/cw4/tree/2.0.0) the handling of time is muddled
-* In ContactManagerPlus interface have added methods:
+* In `ContactManagerPlus` interface have added methods:
   * [void setPretendNow(Calendar pretendNow)](https://github.com/BBK-PiJ-2014-66/cw4/blob/2.0.0/src/ContactManagerPlus.java#L25)
   * [Calendar getPretendNow()](https://github.com/BBK-PiJ-2014-66/cw4/blob/2.0.0/src/ContactManagerPlus.java#L33)
-_Thursday 19 March_
-* _carry on_
+* _Thursday 19 March: carry on ..._
+* These two methods are about JUnit testing and should not be exposed in the Interface for normal use.
+* The implementation `ContactManagerImpl` has a  class variable [Calendar pretendNow](somelink).
+  This is particularly problematic as Serialization is used to store the state for
+  run to run. So this `pretendNow` variable is currently included in the state. Not a good idea
+  there is no need for it to be stored. *So need to get rid of `pretendNow` as a class variable.
+* `ContactManagerImpl` has methods:
+ * public `setPretendNow` from interface `ContactManagerPlus`
+ * public `getPretendNow` from interface `ContactManagerPlus`
+ * private `checkDateIsFuture(date)`
+* In addition have Uninstantiable class [CalendarUtils](somelink) with a single static method:
+ * [public static boolean sameDate(Calendar,Calendar)](somelink)
+
+## Conclusion
+* have Calendar/Date stuff mixed into ContactManager and getting into the save-state-file
+* should separate it out into a package of its own.
+
+--------
