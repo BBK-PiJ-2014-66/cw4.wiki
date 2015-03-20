@@ -20,3 +20,4 @@ _Sunday 15 March 2015_
 * have Calendar/Date stuff mixed into ContactManager and getting into the save-state-file
 * should separate it out into a package of its own.
 * Q: what to call it? `timetools` seems a nice name. But need to think about package namespace issue? See 
+[[Refactoring #3 package namespace, api @version and @since|Refactoring #3 package namespace+]]
