@@ -6,6 +6,8 @@ _Friday 20 March 2015_
 * do not have a real URL so invent a fictitious one `fictitiousurl.uk` 
 * so new *`timetools` package should be `package uk.fictitiousurl.timetools` ([[Refactoring #2 clean up time|Refactoring #2 clean up time]])
 
+## @version and @since
+Have been using `@since` with a date but this is wrong. Instead as we are producing an api and I have *release* versions (kind of) lets have a go at using:
+* @version following http://docs.oracle.com/javase/7/docs/technotes/tools/windows/javadoc.html#version
+* @since following http://docs.oracle.com/javase/7/docs/technotes/tools/windows/javadoc.html#since
 
-## @since
-be using this with a date but this is wrong.
