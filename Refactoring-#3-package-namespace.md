@@ -4,7 +4,8 @@ _Friday 20 March 2015_
 * Namespacing to avoid conflict would seem a good idea. 
 * Java say how to do it http://docs.oracle.com/javase/tutorial/java/package/namingpkgs.html
 * do not have a real URL so invent a fictitious one `fictitiousurl.uk` 
-* so new timetools package should be `package uk.fictitiousurl.timetools`
+* so new *`timetools` package should be `package uk.fictitiousurl.timetools` ([[Refactoring #2 clean up time|Refactoring #2 clean up time]])
+
 
 ## @since
 be using this with a date but this is wrong.
