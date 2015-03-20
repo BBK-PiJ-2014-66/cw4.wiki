@@ -21,3 +21,5 @@ _Sunday 15 March 2015_
 * should separate it out into a package of its own.
 * Q: what to call it? `timetools` seems a nice name. But need to think about package namespace issue? See 
 [[Refactoring #3 package namespace, api version and since|Refactoring #3 package namespace]]
+* The time offset  stuff could usefully go into a singleton object using the enum syntax as this comes up
+with nicely readable code call it `NowOrPretend` with a single instance `TIME`
